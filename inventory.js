@@ -80,7 +80,7 @@ window.INVENTORY = [
   "subcategory": "bourbon",
   "rare": true,
   "in_stock": true,
-  "image": "assets/bottles/blue-run-kentucky-straight-bourbon.webp"
+  "image": "assets/bottles/blue-run-kentucky-straight-bourbon.webp?v=2"
  },
  {
   "name": "Russell's Reserve 10 Year",
@@ -144,7 +144,7 @@ window.INVENTORY = [
   "subcategory": "bourbon",
   "rare": true,
   "in_stock": true,
-  "image": "assets/bottles/old-ezra-7-year-barrel-strength.webp"
+  "image": "assets/bottles/old-ezra-7-year-barrel-strength.webp?v=2"
  },
  {
   "name": "Noah's Mill",
@@ -208,7 +208,7 @@ window.INVENTORY = [
   "subcategory": "bourbon",
   "rare": true,
   "in_stock": true,
-  "image": "assets/bottles/paul-sutton-bourbon.webp"
+  "image": "assets/bottles/paul-sutton-bourbon.webp?v=2"
  },
  {
   "name": "Basil Hayden",
