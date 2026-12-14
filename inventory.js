@@ -19,7 +19,7 @@ window.INVENTORY = [
   "image": "assets/bottles/blantons-original-single-barrel.webp"
  },
  {
-  "name": "Stagg",
+  "name": "Stagg Batch 26F",
   "category": "Bourbon & Whiskey",
   "subcategory": "bourbon",
   "rare": true,
