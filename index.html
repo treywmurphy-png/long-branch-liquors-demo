@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Long Branch Liquors | Rare Bourbon in Springfield, KY (Demo)</title>
+<meta name="description" content="Rare and hard-to-find bourbon, rye, tequila and more in Springfield, Kentucky. Call to reserve.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon-180.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- 21+ AGE GATE -->
+<div id="agegate" class="agegate" role="dialog" aria-modal="true" aria-labelledby="ag-title" hidden>
+  <div class="agebox">
+    <div class="crest" data-logo>LB</div>
+    <h2 id="ag-title" data-store-name></h2>
+    <p class="age-q">You must be 21 or older to enter.</p>
+    <div class="age-actions">
+      <button class="btn btn-amber" id="age-yes">I'm 21 or older</button>
+      <button class="btn btn-ghost" id="age-no">I'm under 21</button>
+    </div>
+    <p id="age-denied" class="age-denied" hidden>Sorry, you must be 21 or older to view this site.</p>
+  </div>
+</div>
+
+<div class="demo-bar">Demo preview built by Forge Point Creative.</div>
+
+<header class="top">
+  <a class="brand" href="#top" aria-label="Home">
+    <span class="crest" data-logo>LB</span>
+    <span class="brand-name" data-store-name></span>
+  </a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#rare">Rare</a>
+    <a href="#browse">Browse</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <a class="btn btn-amber btn-sm" data-call href="#">Call</a>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Springfield, Kentucky</p>
+      <h1>Hard-to-find bottles. <em>On the shelf now.</em></h1>
+      <p class="lead">Rare bourbon, rye and small-batch pours that sell out everywhere else. See what's in, then call and we'll set it aside for you.</p>
+      <div class="hero-actions">
+        <a class="btn btn-amber" data-call href="#">Call to Reserve <span data-phone></span></a>
+        <a class="btn btn-ghost" href="#rare">See rare bottles</a>
+      </div>
+      <ul class="facts">
+        <li><span class="k">Today</span><span id="today-hours">--</span></li>
+        <li><span class="k">Find us</span><a data-directions href="#" target="_blank" rel="noopener" data-address></a></li>
+        <li><span class="k">Google</span><span><b data-rating></b> &#9733; from <span data-reviews></span> reviews</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="rare" class="band stonewall">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Rare &amp; Hard to Find</h2>
+        <p>The bottles collectors drive for. Availability changes fast, so call to reserve.</p>
+      </div>
+      <div id="rare-grid" class="grid"></div>
+    </div>
+  </section>
+
+  <section id="browse" class="band wood">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Browse the Shelves</h2>
+        <p>A sample of what's in the store. Not every bottle is listed yet.</p>
+      </div>
+      <div class="tools">
+        <label class="search"><span class="sr">Search bottles</span><input id="q" type="search" placeholder="Search bottles (try Blanton's)" autocomplete="off"></label>
+        <div id="chips" class="chips" role="group" aria-label="Jump to a section"></div>
+      </div>
+      <div id="sections"></div>
+      <p id="none" class="none" hidden>No bottles match that search. Call us, we may have it in the back.</p>
+    </div>
+  </section>
+
+  <section id="visit" class="band wood">
+    <div class="wrap visit">
+      <div>
+        <div class="sec-head"><h2>Visit the Store</h2></div>
+        <p class="addr" data-address></p>
+        <a class="btn btn-ghost btn-sm" data-directions href="#" target="_blank" rel="noopener">Get directions</a>
+        <table class="hours" id="hours-table"></table>
+        <div class="hero-actions">
+          <a class="btn btn-amber" data-call href="#">Call to Reserve <span data-phone></span></a>
+          <a class="btn btn-ghost" data-fb href="#" target="_blank" rel="noopener">Follow on Facebook</a>
+        </div>
+      </div>
+      <div class="map">
+        <iframe id="map" title="Map to the store" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><b data-store-name></b> &middot; <span data-address></span> &middot; <a data-call href="#" data-phone></a></p>
+    <p class="fine">Please drink responsibly. Must be 21+. Inventory shown is a partial sample and may not reflect what's on the shelf right now; call to confirm. No online sales.</p>
+    <p class="credit">Demo built by <a href="https://forgepointcreative.com" target="_blank" rel="noopener">Forge Point Creative</a></p>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script src="inventory.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
